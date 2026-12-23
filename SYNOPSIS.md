@@ -1,6 +1,6 @@
 # One-Page Executive Synopsis — Secure Defence Logistics MIS
 
-**Purpose:** Zero-cost, auditable defence procurement Management Information System built for the **Army Design Bureau Data Analyst** benchmark: multi-source ingestion, SQL/Python cleaning, exact `Decimal` financial reconciliation, modification hygiene, anomaly screening, confidentiality controls, executive reporting, and automated verification.
+**Purpose:** Zero-cost, auditable defence procurement Management Information System — an independent student prototype based on the public Army Design Bureau Data Analyst internship description; not affiliated with or endorsed by the Army. Demonstrates multi-source ingestion, SQL/Python cleaning, exact `Decimal` financial reconciliation, modification hygiene, anomaly screening, confidentiality controls, executive reporting, and automated verification.
 
 ## Data Sources & Period Covered
 - **Primary Source:** USAspending.gov Official Bulk Award Download API — **Department of the Army** (DoD subtier), contract award types `A`, `B`, `C`, `D`.

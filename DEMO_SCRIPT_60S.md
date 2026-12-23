@@ -1,6 +1,6 @@
 # 60-Second Demo Script — Secure Defence Logistics MIS
 
-**Target Audience:** Army Design Bureau Data Analyst Interview Panel / Procurement Leadership  
+**Target Audience:** Data Analyst Interview Panel / Procurement Leadership *(independent student prototype based on the public Army Design Bureau Data Analyst internship description; not affiliated with or endorsed by the Army)*  
 **Total Time:** ~60 seconds  
 **Prerequisites:** Run `python refresh.py` once beforehand, launch `make app`, and use rotated credentials from `~/.config/secure_defence_logistics_mis/local_credentials.txt`.
 

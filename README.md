@@ -1,6 +1,6 @@
 # Secure Defence Logistics MIS
 
-A free, open-source, auditable defence procurement Management Information System (MIS) built for the **Army Design Bureau Data Analyst** portfolio benchmark. It ingests **only real, public U.S. Department of the Army contract records** from USAspending.gov joined with the official **GSA Acquisition.gov Product and Service Codes (PSC)** reference taxonomy.
+A free, open-source, auditable defence procurement Management Information System (MIS) — an independent student prototype based on the public Army Design Bureau Data Analyst internship description; not affiliated with or endorsed by the Army. It ingests **only real, public U.S. Department of the Army contract records** from USAspending.gov joined with the official **GSA Acquisition.gov Product and Service Codes (PSC)** reference taxonomy.
 
 > **Coverage Statement:** **March and September, FY2024–FY2026 (sample months)** — 6 complete calendar months (**86,716 raw contract transactions**). This is **not** 3 full fiscal years or a continuous monthly time series; no continuous-trend claims are made.
 >
