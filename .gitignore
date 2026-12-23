@@ -1,0 +1,36 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets, keys, passwords, credentials, encrypted lookup (NEVER COMMIT)
+.env
+*.env
+*.key
+*.pem
+*secret*
+*lookup*
+auth_users.json
+users.json
+auth_store.db
+local_credentials.txt
+keys/
+secrets/
+
+# Audit logs (NEVER COMMIT)
+audit_log.jsonl
+*.jsonl
+
+# Raw downloaded data & metadata (reproducible via src/download_data.py)
+data/raw/*
+!data/raw/README.md
+
+# Processed database, logs & local runtime outputs (reproducible via refresh.py)
+data/processed/*
+
+# Generated MIS exports (reproducible via refresh.py)
+outputs/*
+
+# OS files
+.DS_Store
